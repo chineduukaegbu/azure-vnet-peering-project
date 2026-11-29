@@ -1,4 +1,4 @@
-param location string = 'westeurope'
+param location string = 'eastus'
 
 resource chineduVnet 'Microsoft.Network/virtualNetworks@2023-09-01' = {
   name: 'Chinedu-Vnet'
